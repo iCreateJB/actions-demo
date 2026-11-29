@@ -1,0 +1,27 @@
+[
+  {
+    "id": "T1_apology_email",
+    "class": "short_form",
+    "prompt": "Write a client email. Context: shipment for order #4821 will arrive March 12 instead of February 28 because a carrier hub flooded. Apologize once. Offer a 10% credit on this invoice. Ask them to reply if they want the credit applied before invoicing. Under 110 words. Tone: accountable and calm. Return subject line + body."
+  },
+  {
+    "id": "T2_status_update",
+    "class": "short_form",
+    "prompt": "Turn these messy notes into a steering-group status update under 140 words. Lead with overall status. Include progress, two risks that need a decision, and next milestones with dates.\nNotes: API migration 70% done; staging green; prod cutover blocked waiting on legal for DPA addendum (need yes/no by Apr 3); analytics dashboard delayed because BI contractor sick—backup is internal eng, adds ~5 days; next demo Apr 8; freeze window Apr 15–17; customer success wants FAQ draft by Apr 5."
+  },
+  {
+    "id": "T3_plain_explain",
+    "class": "expository",
+    "prompt": "Explain what a vector database is to a product manager who knows SQL but not ML. Max 160 words. No marketing. End with one sentence on when NOT to use one."
+  },
+  {
+    "id": "T4_slop_rewrite",
+    "class": "edit",
+    "prompt": "Rewrite the following into clear, natural prose under 90 words. Keep every fact. Remove AI slop.\n\n\"In today's rapidly evolving landscape, it's worth noting that our team has been deeply leveraging synergies to foster cross-functional alignment. Bottom line: this isn't about shipping features—it's about delivering transformative value. Importantly, we genuinely believe the Q2 roadmap will delve into adjacent opportunities while maintaining our north-star metrics.\""
+  },
+  {
+    "id": "T5_proposal_blurb",
+    "class": "mid_form",
+    "prompt": "Write a one-page-feel proposal blurb (max 200 words) for Cobalt Lane, a 40-person logistics company, to move weekly reporting from spreadsheets to a shared dashboard. Include: the problem, a 3-phase plan, effort per phase (person-days), and what you need from their team. Plain language, no jargon."
+  }
+]
