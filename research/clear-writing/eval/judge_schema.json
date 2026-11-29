@@ -1,0 +1,25 @@
+{
+  "type": "object",
+  "required": ["task_id", "condition", "scores", "terra_likeness", "confidence", "anti_slop_hits", "notes"],
+  "properties": {
+    "task_id": { "type": "string" },
+    "condition": { "type": "string", "enum": ["baseline", "terraclear_v1", "terraclear_v1_hardened", "terraclear_v2", "terraclear_final"] },
+    "scores": {
+      "type": "object",
+      "required": ["D1", "D2", "D3", "D4", "D5", "D6", "D7"],
+      "properties": {
+        "D1": { "type": "number", "minimum": 0, "maximum": 10 },
+        "D2": { "type": "number", "minimum": 0, "maximum": 10 },
+        "D3": { "type": "number", "minimum": 0, "maximum": 10 },
+        "D4": { "type": "number", "minimum": 0, "maximum": 10 },
+        "D5": { "type": "number", "minimum": 0, "maximum": 10 },
+        "D6": { "type": "number", "minimum": 0, "maximum": 10 },
+        "D7": { "type": "number", "minimum": 0, "maximum": 10 }
+      }
+    },
+    "terra_likeness": { "type": "number", "minimum": 0, "maximum": 100 },
+    "confidence": { "type": "number", "minimum": 0, "maximum": 100 },
+    "anti_slop_hits": { "type": "array", "items": { "type": "string" } },
+    "notes": { "type": "string" }
+  }
+}
