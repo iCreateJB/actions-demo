@@ -107,4 +107,14 @@ You will **not** get Terra’s multimodal computer-use stack from prompt alone. 
 | `eval/tasks.json` | 5 workplace writing tasks |
 | `results/` | Blind scores, drafts, summary |
 
-Eval loop target: **mean confidence ≥ 90**, mean terra_likeness ≥ 88, min D5 ≥ 8, zero anti-slop hits.
+### Eval outcome (hardened TerraClear)
+
+| Metric | Baseline | TerraClear final |
+|---|---:|---:|
+| Mean terra_likeness | 69.2 | **94.0** |
+| Mean confidence | 61.0 | **91.6** |
+| Min per-task confidence | — | **91** (all tasks ≥90) |
+| Min D5 | 9 | 9 |
+| Anti-slop hits | 0 | 0 |
+
+**PASS.** Prompt: `prompts/terraclear_final.md`. Full scores: `results/eval_report.json`.
