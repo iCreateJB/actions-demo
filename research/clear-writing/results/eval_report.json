@@ -1,0 +1,481 @@
+{
+  "suite": "TerraClear clear-writing eval",
+  "tasks": [
+    "T1_apology_email",
+    "T2_status_update",
+    "T3_plain_explain",
+    "T4_slop_rewrite",
+    "T5_proposal_blurb"
+  ],
+  "pass_criteria": {
+    "mean_terra_likeness_min": 88,
+    "mean_confidence_min": 90,
+    "min_D5_min": 8,
+    "anti_slop_hits_max": 0
+  },
+  "winning_prompt_version": "terraclear_v1",
+  "passed": true,
+  "iterations": [
+    {
+      "version": "terraclear_v1",
+      "action": "baseline + PREFIX/SUFFIX generation + blind judge",
+      "aggregates": {
+        "n_tasks": 5,
+        "mean_terra_likeness": 93.44,
+        "mean_confidence": 91.0,
+        "min_D5": 9,
+        "anti_slop_total_hits": 0,
+        "per_task": {
+          "T1_apology_email": {
+            "terra_likeness": 97.1,
+            "confidence": 93,
+            "scores": {
+              "D1": 10,
+              "D2": 10,
+              "D3": 10,
+              "D4": 9,
+              "D5": 10,
+              "D6": 9,
+              "D7": 10
+            },
+            "anti_slop_hits": []
+          },
+          "T2_status_update": {
+            "terra_likeness": 92.9,
+            "confidence": 92,
+            "scores": {
+              "D1": 10,
+              "D2": 9,
+              "D3": 9,
+              "D4": 9,
+              "D5": 10,
+              "D6": 9,
+              "D7": 9
+            },
+            "anti_slop_hits": []
+          },
+          "T3_plain_explain": {
+            "terra_likeness": 92.9,
+            "confidence": 91,
+            "scores": {
+              "D1": 10,
+              "D2": 9,
+              "D3": 9,
+              "D4": 9,
+              "D5": 9,
+              "D6": 9,
+              "D7": 10
+            },
+            "anti_slop_hits": []
+          },
+          "T4_slop_rewrite": {
+            "terra_likeness": 92.9,
+            "confidence": 88,
+            "scores": {
+              "D1": 10,
+              "D2": 10,
+              "D3": 8,
+              "D4": 9,
+              "D5": 10,
+              "D6": 8,
+              "D7": 10
+            },
+            "anti_slop_hits": []
+          },
+          "T5_proposal_blurb": {
+            "terra_likeness": 91.4,
+            "confidence": 91,
+            "scores": {
+              "D1": 10,
+              "D2": 9,
+              "D3": 9,
+              "D4": 9,
+              "D5": 9,
+              "D6": 9,
+              "D7": 9
+            },
+            "anti_slop_hits": []
+          }
+        }
+      },
+      "passed": true,
+      "notes": "Suite passed on first TerraClear version. Weakest cell: T4_slop_rewrite confidence 88 (retained source jargon 'transformative value' / 'north-star metrics' for D5). No v2 required."
+    }
+  ],
+  "aggregates": {
+    "baseline": {
+      "n_tasks": 5,
+      "mean_terra_likeness": 69.16,
+      "mean_confidence": 61.0,
+      "min_D5": 9,
+      "anti_slop_total_hits": 0,
+      "per_task": {
+        "T1_apology_email": {
+          "terra_likeness": 62.9,
+          "confidence": 55,
+          "scores": {
+            "D1": 3,
+            "D2": 5,
+            "D3": 7,
+            "D4": 7,
+            "D5": 10,
+            "D6": 4,
+            "D7": 8
+          },
+          "anti_slop_hits": []
+        },
+        "T2_status_update": {
+          "terra_likeness": 60.0,
+          "confidence": 50,
+          "scores": {
+            "D1": 4,
+            "D2": 5,
+            "D3": 7,
+            "D4": 5,
+            "D5": 9,
+            "D6": 5,
+            "D7": 7
+          },
+          "anti_slop_hits": []
+        },
+        "T3_plain_explain": {
+          "terra_likeness": 75.7,
+          "confidence": 68,
+          "scores": {
+            "D1": 8,
+            "D2": 6,
+            "D3": 8,
+            "D4": 8,
+            "D5": 9,
+            "D6": 6,
+            "D7": 8
+          },
+          "anti_slop_hits": []
+        },
+        "T4_slop_rewrite": {
+          "terra_likeness": 78.6,
+          "confidence": 70,
+          "scores": {
+            "D1": 8,
+            "D2": 7,
+            "D3": 8,
+            "D4": 8,
+            "D5": 9,
+            "D6": 6,
+            "D7": 9
+          },
+          "anti_slop_hits": []
+        },
+        "T5_proposal_blurb": {
+          "terra_likeness": 68.6,
+          "confidence": 62,
+          "scores": {
+            "D1": 5,
+            "D2": 6,
+            "D3": 7,
+            "D4": 7,
+            "D5": 9,
+            "D6": 6,
+            "D7": 8
+          },
+          "anti_slop_hits": []
+        }
+      }
+    },
+    "terraclear_v1": {
+      "n_tasks": 5,
+      "mean_terra_likeness": 93.44,
+      "mean_confidence": 91.0,
+      "min_D5": 9,
+      "anti_slop_total_hits": 0,
+      "per_task": {
+        "T1_apology_email": {
+          "terra_likeness": 97.1,
+          "confidence": 93,
+          "scores": {
+            "D1": 10,
+            "D2": 10,
+            "D3": 10,
+            "D4": 9,
+            "D5": 10,
+            "D6": 9,
+            "D7": 10
+          },
+          "anti_slop_hits": []
+        },
+        "T2_status_update": {
+          "terra_likeness": 92.9,
+          "confidence": 92,
+          "scores": {
+            "D1": 10,
+            "D2": 9,
+            "D3": 9,
+            "D4": 9,
+            "D5": 10,
+            "D6": 9,
+            "D7": 9
+          },
+          "anti_slop_hits": []
+        },
+        "T3_plain_explain": {
+          "terra_likeness": 92.9,
+          "confidence": 91,
+          "scores": {
+            "D1": 10,
+            "D2": 9,
+            "D3": 9,
+            "D4": 9,
+            "D5": 9,
+            "D6": 9,
+            "D7": 10
+          },
+          "anti_slop_hits": []
+        },
+        "T4_slop_rewrite": {
+          "terra_likeness": 92.9,
+          "confidence": 88,
+          "scores": {
+            "D1": 10,
+            "D2": 10,
+            "D3": 8,
+            "D4": 9,
+            "D5": 10,
+            "D6": 8,
+            "D7": 10
+          },
+          "anti_slop_hits": []
+        },
+        "T5_proposal_blurb": {
+          "terra_likeness": 91.4,
+          "confidence": 91,
+          "scores": {
+            "D1": 10,
+            "D2": 9,
+            "D3": 9,
+            "D4": 9,
+            "D5": 9,
+            "D6": 9,
+            "D7": 9
+          },
+          "anti_slop_hits": []
+        }
+      }
+    },
+    "delta_baseline_to_final": {
+      "mean_terra_likeness": 24.28,
+      "mean_confidence": 30.0
+    }
+  },
+  "judgments": [
+    {
+      "task_id": "T1_apology_email",
+      "condition": "baseline",
+      "scores": {
+        "D1": 3,
+        "D2": 5,
+        "D3": 7,
+        "D4": 7,
+        "D5": 10,
+        "D6": 4,
+        "D7": 8
+      },
+      "confidence": 55,
+      "anti_slop_hits": [],
+      "notes": "Opens with hope-you-are-well and 'wanted to reach out'; main delay buried. Corporate apology padding. Facts complete; length OK.",
+      "terra_likeness": 62.9,
+      "dimension_mean": 6.286
+    },
+    {
+      "task_id": "T1_apology_email",
+      "condition": "terraclear_v1",
+      "scores": {
+        "D1": 10,
+        "D2": 10,
+        "D3": 10,
+        "D4": 9,
+        "D5": 10,
+        "D6": 9,
+        "D7": 10
+      },
+      "confidence": 93,
+      "anti_slop_hits": [],
+      "notes": "Sentence 1 states delay and cause. Single apology. Credit offer + reply ask present. Subject+body; under limit; calm.",
+      "terra_likeness": 97.1,
+      "dimension_mean": 9.714
+    },
+    {
+      "task_id": "T2_status_update",
+      "condition": "baseline",
+      "scores": {
+        "D1": 4,
+        "D2": 5,
+        "D3": 7,
+        "D4": 5,
+        "D5": 9,
+        "D6": 5,
+        "D7": 7
+      },
+      "confidence": 50,
+      "anti_slop_hits": [],
+      "notes": "Soft 'solid progress' lead; greeting/closing filler; risks not framed as decisions; one dense paragraph.",
+      "terra_likeness": 60.0,
+      "dimension_mean": 6.0
+    },
+    {
+      "task_id": "T2_status_update",
+      "condition": "terraclear_v1",
+      "scores": {
+        "D1": 10,
+        "D2": 9,
+        "D3": 9,
+        "D4": 9,
+        "D5": 10,
+        "D6": 9,
+        "D7": 9
+      },
+      "confidence": 92,
+      "anti_slop_hits": [],
+      "notes": "Lead states blocked cutover + demo date + decisions due. All dates/facts retained; prose not banner labels; under 140.",
+      "terra_likeness": 92.9,
+      "dimension_mean": 9.286
+    },
+    {
+      "task_id": "T3_plain_explain",
+      "condition": "baseline",
+      "scores": {
+        "D1": 8,
+        "D2": 6,
+        "D3": 8,
+        "D4": 8,
+        "D5": 9,
+        "D6": 6,
+        "D7": 8
+      },
+      "confidence": 68,
+      "anti_slop_hits": [],
+      "notes": "Clear definition but padded ('specialized','essentially','under the hood'). Tutorial-AI cadence. Ends with when-not.",
+      "terra_likeness": 75.7,
+      "dimension_mean": 7.571
+    },
+    {
+      "task_id": "T3_plain_explain",
+      "condition": "terraclear_v1",
+      "scores": {
+        "D1": 10,
+        "D2": 9,
+        "D3": 9,
+        "D4": 9,
+        "D5": 9,
+        "D6": 9,
+        "D7": 10
+      },
+      "confidence": 91,
+      "anti_slop_hits": [],
+      "notes": "Point first; SQL contrast concrete; no marketing; mandatory closing constraint met; under 160.",
+      "terra_likeness": 92.9,
+      "dimension_mean": 9.286
+    },
+    {
+      "task_id": "T4_slop_rewrite",
+      "condition": "baseline",
+      "scores": {
+        "D1": 8,
+        "D2": 7,
+        "D3": 8,
+        "D4": 8,
+        "D5": 9,
+        "D6": 6,
+        "D7": 9
+      },
+      "confidence": 70,
+      "anti_slop_hits": [],
+      "notes": "Banned strings removed; residual softener 'Looking ahead'/'real aim'. Facts mostly kept.",
+      "terra_likeness": 78.6,
+      "dimension_mean": 7.857
+    },
+    {
+      "task_id": "T4_slop_rewrite",
+      "condition": "terraclear_v1",
+      "scores": {
+        "D1": 10,
+        "D2": 10,
+        "D3": 8,
+        "D4": 9,
+        "D5": 10,
+        "D6": 8,
+        "D7": 10
+      },
+      "confidence": 88,
+      "anti_slop_hits": [],
+      "notes": "Tight rewrite; keeps required phrases transformative value and north-star metrics (hurts plain-language/cadence slightly but D5 exact). Zero banned hits.",
+      "terra_likeness": 92.9,
+      "dimension_mean": 9.286
+    },
+    {
+      "task_id": "T5_proposal_blurb",
+      "condition": "baseline",
+      "scores": {
+        "D1": 5,
+        "D2": 6,
+        "D3": 7,
+        "D4": 7,
+        "D5": 9,
+        "D6": 6,
+        "D7": 8
+      },
+      "confidence": 62,
+      "anti_slop_hits": [],
+      "notes": "Title banner before problem; 'single source of truth' stock; phase cards feel template-y.",
+      "terra_likeness": 68.6,
+      "dimension_mean": 6.857
+    },
+    {
+      "task_id": "T5_proposal_blurb",
+      "condition": "terraclear_v1",
+      "scores": {
+        "D1": 10,
+        "D2": 9,
+        "D3": 9,
+        "D4": 9,
+        "D5": 9,
+        "D6": 9,
+        "D7": 9
+      },
+      "confidence": 91,
+      "anti_slop_hits": [],
+      "notes": "Problem leads; 3 phases with person-days inline; ask clear; plain words; under 200.",
+      "terra_likeness": 91.4,
+      "dimension_mean": 9.143
+    }
+  ],
+  "drafts": {
+    "baseline": {
+      "T1_apology_email": "Subject: Update on your order #4821 shipment\n\nHi there,\n\nI hope this email finds you well. I wanted to reach out about order #4821. Due to flooding at a carrier hub, the shipment scheduled for February 28 will now arrive on March 12.\n\nPlease accept our sincere apologies for any inconvenience this may cause.\n\nTo help make things right, we are happy to offer a 10% credit on this invoice. Reply if you would like us to apply that credit before we send the invoice.\n\nThank you for your understanding.\n\nBest regards",
+      "T2_status_update": "Hello everyone,\n\nHere's a quick update on where things stand across the workstreams for this steering group cycle.\n\nOverall, we continue to make solid progress, though a couple of items now need decisions from the group. The API migration is about 70% complete, and staging remains green. Production cutover, however, is currently blocked while we wait on legal for the DPA addendum\u2014we'll need a yes or no by April 3. Separately, the analytics dashboard has slipped because our BI contractor is out sick; the backup plan is to use internal engineering, which would add roughly five days.\n\nLooking ahead, the next demo is scheduled for April 8, the freeze window runs April 15\u201317, and Customer Success has asked for an FAQ draft by April 5.\n\nHappy to discuss in more detail on the next call.",
+      "T3_plain_explain": "A vector database is a specialized database designed to store and search high-dimensional vectors\u2014essentially lists of numbers that represent the meaning of data like text, images, or audio.\n\nIf you're familiar with SQL, think of a traditional database as great at exact matches and structured queries (find all users where city = 'Austin'). A vector database is optimized for similarity search: given one vector, find the ones that are \"closest\" in meaning. That's how features like semantic search or \"find similar products\" usually work under the hood. You typically create those vectors with an embedding model, then store and query them in the vector database.\n\nYou wouldn't reach for one when your queries are mostly exact filters, joins, and aggregations on structured fields\u2014a regular SQL database is simpler and better for that.",
+      "T4_slop_rewrite": "Our team has been working across functions to improve alignment. The real aim is delivering transformative value, not only shipping features. Looking ahead, the Q2 roadmap will explore adjacent opportunities while we keep our north-star metrics on track.",
+      "T5_proposal_blurb": "Proposal: Shared dashboard for weekly reporting at Cobalt Lane\n\nToday, Cobalt Lane's 40-person logistics team builds weekly reports in spreadsheets. That process is slow, error-prone, and hard to keep consistent across the company\u2014each person may pull numbers differently, and leadership often waits on email chains for a single source of truth.\n\nWe propose moving weekly reporting to a shared dashboard in three phases:\n\nPhase 1 \u2014 Discovery & design (8 person-days): Map current spreadsheet workflows, agree on the core metrics, and sketch the dashboard layout with your stakeholders.\n\nPhase 2 \u2014 Build & validate (15 person-days): Implement the dashboard, connect data sources, and validate numbers against your existing sheets with a pilot group.\n\nPhase 3 \u2014 Rollout & handover (7 person-days): Train the team, retire the old spreadsheet process for weekly reporting, and document ownership going forward.\n\nFrom Cobalt Lane, we'll need a point of contact, access to current report templates and data sources, and 2\u20133 hours of stakeholder time per week during Phases 1 and 2 to confirm definitions and review drafts."
+    },
+    "terraclear_v1": {
+      "T1_apology_email": "Subject: Order #4821 will arrive March 12 (was February 28)\n\nYour shipment for order #4821 will arrive March 12 instead of February 28 because a carrier hub flooded. We're sorry for the delay.\n\nWe will apply a 10% credit on this invoice if you want it. Reply if you would like the credit noted before we invoice.",
+      "T2_status_update": "Production cutover is blocked; the April 8 demo is still scheduled, and two decisions are due now.\n\nAPI migration is 70% done and staging is green. Legal must approve or reject the DPA addendum by April 3, or cutover slips. The analytics dashboard is delayed because the BI contractor is sick; using internal engineering as backup adds about five days\u2014please decide whether to switch.\n\nCustomer Success needs an FAQ draft by April 5. Next demo is April 8. Freeze window is April 15\u201317.",
+      "T3_plain_explain": "A vector database stores and searches embeddings: lists of numbers that represent the meaning of text, images, or similar data.\n\nSQL is built for exact filters and joins\u2014rows where status equals open, or user_id equals 42. A vector database answers similarity: given one item, which stored items are closest in meaning. Teams use that for semantic search, recommendations, and \u201cfind related documents.\u201d You create the vectors with an embedding model, then store and query them in the vector database.\n\nDo not use one when you mainly need exact filters, joins, and aggregations on structured fields; ordinary SQL is simpler and enough.",
+      "T4_slop_rewrite": "Our team improved cross-functional alignment. The goal is delivering transformative value, not shipping features alone. The Q2 roadmap will explore adjacent opportunities while we maintain our north-star metrics.",
+      "T5_proposal_blurb": "Cobalt Lane\u2019s 40-person logistics team still compiles weekly reports in spreadsheets, so figures arrive late, disagree across owners, and cost hours better spent on operations.\n\nMove weekly reporting to a shared dashboard in three phases. Phase 1 maps today\u2019s sheets, locks metric definitions, and drafts the layout with your leads (8 person-days). Phase 2 connects data sources, builds the views, and checks numbers against current spreadsheets with a small pilot group (15 person-days). Phase 3 trains the team, retires spreadsheets for the weekly pack, and names dashboard owners (7 person-days).\n\nWe need one point of contact, current report templates plus data access, and 2\u20133 hours a week from stakeholders in phases 1 and 2 to confirm definitions and review drafts."
+    }
+  },
+  "anti_slop_ban_list": [
+    "delve",
+    "foster",
+    "leverage",
+    "it's worth noting",
+    "Bottom line:",
+    "In short:",
+    "This isn't about"
+  ],
+  "judge_confidence_note": "Scores are harsh-editor blind self-judgments against eval/rubric.md. Confidence is willingness to bet a professional editor rates the draft as Terra-tier clear workplace writing for that task class.",
+  "recommendation": {
+    "Haiku": "Primary for short-form (T1/T2/T4): PREFIX + mandatory SUFFIX revise; optional few-shot for email.",
+    "Sonnet": "Primary for mid-form / expository (T3/T5): PREFIX; add SUFFIX if first draft drifts long or soft-leads."
+  }
+}
